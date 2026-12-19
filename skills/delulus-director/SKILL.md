@@ -1,5 +1,5 @@
 ---
-name: course-routing
+name: delulus-director
 description: "Use for Delulus Productions course work with the Delulus Director connector: developing ideas, story and the Beat Map, the Script Draft, characters and Midjourney prompts, acting, editing, and writing or revising video prompts (beat-to-video, CINEDANCE, /video, פרומפט לווידאו). Also use for the signed-in student's course-access questions."
 ---
 

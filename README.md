@@ -10,10 +10,10 @@ Access is included for eligible course purchasers and requires signing in with a
 
 ### In the Claude app (claude.ai, desktop or mobile)
 
-1. Open **Settings → Connectors** and choose **Add custom connector**.
-2. Name it **Delulus Director** and paste this URL: `https://director.delulus.productions/director/mcp`
+1. Open **Plugins** in the sidebar, then choose **Add → Add custom connector**.
+2. Name it **Delulus Director** and paste this URL: `https://director.delulus.productions/director/mcp`, then select **Continue**.
 3. Select **Connect** and sign in with the email linked to your course access, then approve access.
-4. In your chat, make sure Delulus Director is switched on under the **+** menu → **Connectors**, and ask your course question.
+4. In your chat, make sure Delulus Director is switched on under the **+** menu → **Plugins**, and ask your course question.
 
 Once Delulus Director is listed in Claude's directory, you will also be able to add it from there in one step.
 
@@ -36,8 +36,8 @@ The first time Claude uses a Delulus Director tool, sign in with the email linke
 
 ## What this plugin contains and connects to
 
-- **One skill**, `course-routing`, which tells Claude which course stage a request belongs to and how to read the course guidance completely and currently.
-- **One remote MCP server**, `delulus-director`, at `https://director.delulus.productions/director/mcp`. It is operated by Delulus Productions and exposes four read-only tools:
+- **One skill**, `delulus-director`, which tells Claude which course stage a request belongs to and how to read the course guidance completely and currently.
+- **One remote MCP server**, `Delulus-Director`, at `https://director.delulus.productions/director/mcp`. It is operated by Delulus Productions and exposes four read-only tools:
   - `director_guidance` returns the course reference material for one stage (story, screenplay, characters, directing, performance or editing), in parts.
   - `director_visual_examples` returns 1–3 original, AI-generated course illustrations of camera, framing and focus choices, with captions and hosted image links.
   - `director_validate_video_prompt` is an optional structural diagnostic used only when explicitly requested. Prompt delivery and revisions do not wait for server approval. It returns advisory findings or the exact checked text. It does not generate media or verify actual provider selection.

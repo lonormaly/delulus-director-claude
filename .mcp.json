@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "delulus-director": {
+    "Delulus-Director": {
       "type": "http",
       "url": "https://director.delulus.productions/director/mcp"
     }
